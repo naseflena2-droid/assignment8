@@ -1,0 +1,464 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.part1 {
+    background-color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid rgb(233, 233, 233);
+    border-radius: 5px;
+    padding: 15px 70px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.partt1 {
+    margin: 0;
+}
+
+.bold {
+    font-weight: bold;
+    margin: 0;
+}
+
+.meal {
+    color: oklch(0.77 0.03 114.23);
+    font-size: 15px;
+    margin: 0;
+}
+
+.fa-utensils {
+    background-color: oklch(0.68 0.21 40.32);
+    color: white;
+    padding: 12px;
+    font-size: 20px;
+    padding: 10px 30px 10px 10px;
+}
+
+.part12 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+}
+
+.part12 img {
+    width: 30px;
+    height: 30px;
+    border: 1px solid oklch(0.68 0.21 40.32);
+}
+
+.fa-bookmark:hover,
+.fa-clock-rotate-left:hover,
+.fa-gear:hover {
+    color: oklch(0.68 0.21 40.32);
+    transition: 0.2s;
+}
+
+.part2 {
+    background-color: oklch(0.98 0.02 86.01);
+}
+
+.food {
+
+    padding: 30px 0px 10px 50px;
+    width: 90%;
+    margin: 0px 0px 10px 70px;
+    display: flex;
+
+
+}
+
+.food img {
+    width: 40%;
+    border-radius: 15px;
+    height: auto;
+    position: sticky;
+}
+
+.review {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: 1px solid white;
+    background-color: white;
+    border-radius: 15px;
+    width: 12%;
+    padding: 3px 5px;
+    position: absolute;
+    top: 130px;
+    left: 150px;
+}
+
+.revieww {
+    font-weight: bold;
+    color: black;
+}
+
+.reviewww {
+    color: oklch(55.1% .027 264.364);
+    font-size: 14px;
+}
+
+.fa-star {
+    color: oklch(85.2% .199 91.936);
+}
+
+.prep {
+    border: 1px solid white;
+    background-color: white;
+    width: 30%;
+    border-radius: 15px;
+    position: absolute;
+    top: 685px;
+    left: 150px;
+    display: flex;
+}
+
+.prep1 {
+    border: 1px solid transparent;
+    width: 20%;
+    text-align: center;
+    margin: 0px 0px 0px 35px;
+}
+
+.fa-clock {
+    color: oklch(70.5% .213 47.604);
+}
+
+.prep1 p {
+    color: oklch(55.1% .027 264.364);
+}
+
+.prep2 {
+    border: 1px solid transparent;
+    width: 20%;
+    text-align: center;
+    margin: 0px 0px 0px 35px;
+}
+
+.fa-fire-burner {
+    color: oklch(63.7% .237 25.331);
+}
+
+.prep2 p {
+    color: oklch(55.1% .027 264.364);
+}
+
+.prep3 {
+    border: 1px solid transparent;
+    width: 20%;
+    text-align: center;
+    margin: 0px 0px 0px 35px;
+}
+
+.fa-users {
+    color: oklch(62.3% .214 259.815);
+}
+
+.prep3 p {
+    color: oklch(55.1% .027 264.364);
+}
+
+.part3 {
+    background-color: white;
+    width: 60%;
+    border-radius: 15px;
+    position: relative;
+}
+
+.Intermediate {
+    border: 1px solid oklch(96.2% .044 156.743);
+    width: 14%;
+    height: 25px;
+    text-align: center;
+    padding: 0px 5px 5px 5px;
+    border-radius: 15px;
+    color: oklch(52.7% .154 150.069);
+    background-color: oklch(96.2% .044 156.743);
+    font-weight: bold;
+    font-size: 12px;
+    position: relative;
+    top: 40px;
+    left: 40px;
+}
+
+.Mediterranean {
+    border: 1px solid oklch(93.2% .032 255.585);
+    width: 14%;
+    height: 25px;
+    text-align: center;
+    padding: 0px 5px 5px 5px;
+    border-radius: 15px;
+    color: oklch(48.8% .243 264.376);
+    background-color: oklch(93.2% .032 255.585);
+    font-weight: bold;
+    font-size: 12px;
+    position: relative;
+    top: 15px;
+    left: 150px;
+}
+
+.part31 {
+    display: flex;
+    position: relative;
+    top: 20px;
+}
+
+.icon {
+    position: relative;
+}
+
+.icon p {
+    padding: 0px 0px 0px 45px;
+    color: rgb(112, 112, 112);
+    font-size: 18px;
+}
+
+.icon span {
+    font-size: 35px;
+    font-weight: bold;
+    align-items: center;
+    padding: 0px 0px 0px 45px;
+}
+
+.icons {
+    margin: 10px 80px;
+    position: absolute;
+    left: 430px;
+    font-size: 22px;
+    gap: 5px;
+}
+
+.bookmark-color,
+.fa-share-nodes {
+    background-color: oklch(95.4% .038 75.164);
+    color: oklch(70.5% .213 47.604);
+    width: 40px;
+    height: 40px;
+    padding: 10px 0px 0px 0px;
+    border-radius: 10px;
+}
+
+.bookmark-color:hover,
+.fa-share-nodes:hover {
+    background-color: oklch(90.1% .076 70.697);
+    transition-duration: 0.3s;
+}
+
+.time {
+    display: flex;
+    background-color: oklch(97.1% .013 17.38);
+    margin: 20px 0px 0px 40px;
+    padding: 10px 20px 10px 10px;
+    border-radius: 15px;
+    width: 90%;
+    box-shadow: -4px 0px #ff253a;
+}
+
+.timee {
+    color: #ff253a;
+}
+
+.timeee {
+
+    color: #ff253a;
+    padding: 0px 0px 0px 10px;
+}
+
+.timeee span {
+    color: oklch(44.4% .177 26.899);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.fa-triangle-exclamation {
+    padding: 20px 20px 0px 0px;
+}
+
+.fa-1,
+.fa-2,
+.fa-3,
+.fa-4,
+.fa-5,
+.fa-6,
+.fa-7,
+.fa-8 {
+    background-color: oklch(70.5% .213 47.604);
+    color: white;
+    border-radius: 25px;
+    font-size: 15px;
+    height: 3%;
+}
+
+.nav-tabs,
+.nav-link,
+.nav-link.active {
+    color: gray !important;
+    border: none;
+}
+
+.nav-tabs .nav-link:hover,
+.nav-link.active {
+    color: oklch(70.5% .213 47.604) !important;
+    border: none;
+}
+
+.nav-tabs {
+    padding: 5px 0px 0px 50px;
+}
+
+.one {
+    border: 1px solid oklch(70.5% .213 47.604);
+    background-color: oklch(70.5% .213 47.604);
+    color: white;
+    width: 7%;
+    height: 5%;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 19px;
+    margin: 5px 10px 5px 10px;
+}
+
+.flex,
+.flexx,
+.flexxx {
+    display: flex;
+}
+
+.onee {
+    margin: 5px 0px;
+    width: 80%;
+    color: rgb(59, 59, 59);
+}
+
+.Calories {
+    display: flex;
+    border: 1px solid rgb(240, 240, 240);
+    padding: 5px 0px 5px 10px;
+    width: 43%;
+    background-color: rgb(240, 240, 240);
+    border-radius: 15px;
+    margin: 5px 8px;
+
+}
+
+.kcal {
+    padding: 5px 0px 5px 70px;
+
+}
+
+.fa-fire {
+    border: 1px solid oklch(98.7% .026 102.212);
+    color: oklch(70.5% .213 47.604);
+    background-color: oklch(98.7% .026 102.212);
+    width: 15%;
+    height: 90%;
+    padding: 8px 0px 0px 0px;
+    margin: 0px 10px;
+    border-radius: 10px;
+
+}
+
+.fa-dumbbell {
+    border: 1px solid oklch(93.2% .032 255.585);
+    color: oklch(62.3% .214 259.815);
+    background-color: oklch(93.2% .032 255.585);
+    width: 15%;
+    height: 90%;
+    padding: 8px 0px 0px 0px;
+    margin: 0px 10px;
+    border-radius: 10px;
+}
+
+.fa-wheat-awn {
+    border: 1px solid oklch(97.3% .071 103.193);
+    color: oklch(66.6% .179 58.318);
+    background-color: oklch(97.3% .071 103.193);
+    width: 15%;
+    height: 90%;
+    padding: 8px 0px 0px 0px;
+    margin: 0px 10px;
+    border-radius: 10px;
+}
+
+.fa-droplet {
+    border: 1px solidoklch(93.6% .032 17.717);
+    color: oklch(57.7% .245 27.325);
+    background-color: oklch(93.6% .032 17.717);
+    width: 15%;
+    height: 90%;
+    padding: 8px 0px 0px 0px;
+    margin: 0px 10px;
+    border-radius: 10px;
+}
+
+.fa-seedling {
+
+    border: 1px solid oklch(96.2% .044 156.743);
+    color: oklch(62.7% .194 149.214);
+    background-color: oklch(96.2% .044 156.743);
+    width: 15%;
+    height: 90%;
+    padding: 8px 0px 0px 0px;
+    margin: 0px 10px;
+    border-radius: 10px;
+}
+
+.fa-cube {
+    border: 1px solid oklch(94.8% .028 342.258);
+    color: oklch(59.2% .249 .584);
+    background-color: oklch(94.8% .028 342.258);
+    width: 15%;
+    height: 90%;
+    padding: 8px 0px 0px 0px;
+    margin: 0px 10px;
+    border-radius: 10px;
+}
+
+.chef1 {
+    display: flex;
+    border: 1px solid oklch(98.7% .022 95.277);
+    background-color: oklch(98.7% .022 95.277);
+    width: 90%;
+    border-radius: 10px;
+    padding: 5px 15px;
+    box-shadow: -5px 0px oklch(82.8% .189 84.429);
+    margin: 10px 0px 10px 20px;
+}
+
+.fa-check {
+    border: 1px solid oklch(66.6% .179 58.318);
+    background-color: oklch(66.6% .179 58.318);
+    width: 4%;
+    height: 12%;
+    color: white;
+    margin: 5px 10px 0px 0px;
+}
+
+.btn {
+    border: 1px solid oklch(70.5% .213 47.604);
+    background-color: oklch(70.5% .213 47.604);
+    color: white;
+    margin: 0px 0px 0px 40px;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background-color: oklch(70.5% .213 47.604);
+    color: white;
+    transition-duration: 0.3s;
+}
